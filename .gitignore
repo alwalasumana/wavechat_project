@@ -1,0 +1,24 @@
+# Node dependencies
+**/node_modules/
+**/package-lock.json
+
+# Environment variables (Sensitive information)
+**/.env
+**/.env.local
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build outputs
+**/dist/
+**/build/
+
+# AI Coding Assistants / Local Cache
+.claude/
+.sixth/
